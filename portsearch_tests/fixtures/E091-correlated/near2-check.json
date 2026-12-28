@@ -1,0 +1,31 @@
+{
+  "arcs": 32032,
+  "centers": 300000000000,
+  "coarse_corners": 48,
+  "decorated_types": 90,
+  "edge_pools": 691,
+  "gluing_rank_density": "62033/40000",
+  "input": "b30560040cfd7cd36115eb0cd1b2a4db209c6738b25de0d4fe12ea4cd5b12491",
+  "limit_only": true,
+  "max_quotient": "1869399689616031019797321/1869404897949359375000000",
+  "profile": [
+    82623750000,
+    105419512145,
+    111956737855,
+    105419512145,
+    53290762145,
+    89160975710,
+    82623750000
+  ],
+  "ratio": "42033/20000",
+  "refined_types": 11826,
+  "rows": 1170,
+  "schema": "e091-fano-audit-v1",
+  "strict": true,
+  "vertices": 630495000000,
+  "witness": [
+    "W",
+    35,
+    35
+  ]
+}

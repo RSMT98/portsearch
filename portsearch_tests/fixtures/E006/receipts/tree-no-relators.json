@@ -1,0 +1,91 @@
+{
+  "transitions": [
+    [
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      2,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  ],
+  "receipt": {
+    "schema": "portsearch-e006-deduction-only-v1",
+    "source_sha256": "367f3bbe5aa5655d1f249a635e6aed73afd653dc8dd48fb73f5d947d681a9416",
+    "basis": [],
+    "steps": [],
+    "final": {
+      "transitions": [
+        [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          2,
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "original_vertex_map": [
+        0,
+        1,
+        2
+      ],
+      "source_root_image": 0,
+      "sha256": "367f3bbe5aa5655d1f249a635e6aed73afd653dc8dd48fb73f5d947d681a9416"
+    },
+    "power": null,
+    "producer": {
+      "status": "stable",
+      "max_work": 200000,
+      "work": 14,
+      "scans": 0,
+      "edge_steps": 0,
+      "join_steps": 0,
+      "vertices_removed": 0
+    }
+  }
+}

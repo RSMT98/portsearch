@@ -1,0 +1,1914 @@
+[
+  {
+    "index": 0,
+    "source": {
+      "k": 3,
+      "types": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6
+      ],
+      "edges": [
+        [
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          4,
+          2
+        ],
+        [
+          0,
+          5,
+          4
+        ],
+        [
+          0,
+          9,
+          3
+        ],
+        [
+          0,
+          10,
+          7
+        ],
+        [
+          0,
+          11,
+          8
+        ],
+        [
+          0,
+          15,
+          5
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          17,
+          1
+        ],
+        [
+          1,
+          3,
+          7
+        ],
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          1,
+          9,
+          19
+        ],
+        [
+          1,
+          10,
+          20
+        ],
+        [
+          1,
+          11,
+          18
+        ],
+        [
+          1,
+          15,
+          10
+        ],
+        [
+          1,
+          16,
+          9
+        ],
+        [
+          1,
+          17,
+          11
+        ],
+        [
+          2,
+          0,
+          13
+        ],
+        [
+          2,
+          1,
+          12
+        ],
+        [
+          2,
+          2,
+          14
+        ],
+        [
+          2,
+          9,
+          18
+        ],
+        [
+          2,
+          10,
+          19
+        ],
+        [
+          2,
+          11,
+          5
+        ],
+        [
+          2,
+          12,
+          3
+        ],
+        [
+          2,
+          13,
+          4
+        ],
+        [
+          2,
+          14,
+          20
+        ],
+        [
+          6,
+          0,
+          6
+        ],
+        [
+          6,
+          1,
+          15
+        ],
+        [
+          6,
+          2,
+          17
+        ],
+        [
+          6,
+          15,
+          13
+        ],
+        [
+          6,
+          16,
+          14
+        ],
+        [
+          6,
+          17,
+          16
+        ],
+        [
+          6,
+          18,
+          8
+        ],
+        [
+          6,
+          19,
+          7
+        ],
+        [
+          6,
+          20,
+          12
+        ]
+      ]
+    },
+    "triage": {
+      "schema": "portsearch-triage-v1",
+      "source_sha256": "7eb0609d6e6dfac4b634f4ee6ffc7ad240dcbfdcce0ce78df6e502746a7f0ac7",
+      "images": [],
+      "free": null,
+      "torsion": null,
+      "budget": {
+        "max_images": 256
+      }
+    },
+    "audit": {
+      "source_sha256": "7eb0609d6e6dfac4b634f4ee6ffc7ad240dcbfdcce0ce78df6e502746a7f0ac7",
+      "D_status": "UNKNOWN",
+      "group_status": "UNKNOWN",
+      "free_presentation": null,
+      "checked_images": 0,
+      "transport": "fixed_source_presentation_only",
+      "complete_odd_B_source": true
+    },
+    "learned_rules": [
+      {
+        "schema": "portsearch-rule-v2",
+        "context": "odd-B/F2/phase41-v1",
+        "premises": [
+          [
+            0,
+            1,
+            7,
+            2,
+            7
+          ],
+          [
+            0,
+            2,
+            2,
+            1,
+            7,
+            5,
+            3
+          ],
+          [
+            0,
+            2,
+            7,
+            1,
+            2,
+            3,
+            3
+          ],
+          [
+            0,
+            2,
+            7,
+            7,
+            4,
+            6
+          ],
+          [
+            1,
+            1,
+            5,
+            3,
+            7
+          ]
+        ],
+        "derivation": [
+          {
+            "op": "premise",
+            "index": 0
+          },
+          {
+            "op": "premise",
+            "index": 1
+          },
+          {
+            "op": "premise",
+            "index": 2
+          },
+          {
+            "op": "premise",
+            "index": 3
+          },
+          {
+            "op": "premise",
+            "index": 4
+          },
+          {
+            "op": "eliminate",
+            "relation": 0,
+            "target": 1,
+            "letter": 0
+          },
+          {
+            "op": "inverse",
+            "source": 5
+          },
+          {
+            "op": "eliminate",
+            "relation": 0,
+            "target": 2,
+            "letter": 0
+          },
+          {
+            "op": "inverse",
+            "source": 7
+          },
+          {
+            "op": "eliminate",
+            "relation": 0,
+            "target": 3,
+            "letter": 0
+          },
+          {
+            "op": "conjugate",
+            "source": 9,
+            "by": [
+              6,
+              5,
+              6,
+              3,
+              2,
+              7,
+              7
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 4,
+            "target": 8,
+            "letter": 2
+          },
+          {
+            "op": "conjugate",
+            "source": 11,
+            "by": [
+              6
+            ]
+          },
+          {
+            "op": "conjugate",
+            "source": 12,
+            "by": [
+              6,
+              3,
+              3,
+              6,
+              1,
+              1,
+              7,
+              3,
+              7
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 4,
+            "target": 6,
+            "letter": 2
+          },
+          {
+            "op": "inverse",
+            "source": 14
+          },
+          {
+            "op": "conjugate",
+            "source": 15,
+            "by": [
+              6,
+              3,
+              3,
+              6,
+              1,
+              6,
+              3,
+              3,
+              7,
+              1,
+              7
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 4,
+            "target": 10,
+            "letter": 2
+          },
+          {
+            "op": "conjugate",
+            "source": 17,
+            "by": [
+              1,
+              7,
+              3,
+              7
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 4,
+            "target": 0,
+            "letter": 2
+          },
+          {
+            "op": "inverse",
+            "source": 13
+          },
+          {
+            "op": "overlap",
+            "left": 20,
+            "right": 18,
+            "left_rotation": 0,
+            "right_rotation": 5,
+            "length": 9
+          },
+          {
+            "op": "conjugate",
+            "source": 21,
+            "by": [
+              1,
+              1,
+              7
+            ]
+          },
+          {
+            "op": "conjugate",
+            "source": 22,
+            "by": [
+              1,
+              7,
+              3,
+              7
+            ]
+          },
+          {
+            "op": "overlap",
+            "left": 23,
+            "right": 16,
+            "left_rotation": 0,
+            "right_rotation": 0,
+            "length": 5
+          },
+          {
+            "op": "conjugate",
+            "source": 24,
+            "by": [
+              6,
+              3,
+              6
+            ]
+          },
+          {
+            "op": "inverse",
+            "source": 25
+          },
+          {
+            "op": "conjugate",
+            "source": 26,
+            "by": [
+              1,
+              1,
+              7,
+              3,
+              7
+            ]
+          },
+          {
+            "op": "inverse",
+            "source": 27
+          },
+          {
+            "op": "conjugate",
+            "source": 28,
+            "by": [
+              6,
+              1,
+              6,
+              3,
+              3
+            ]
+          },
+          {
+            "op": "product",
+            "left": 19,
+            "right": 29
+          }
+        ],
+        "conclusion": {
+          "kind": "protected_power",
+          "source": 30,
+          "root": [
+            0,
+            3
+          ],
+          "exponent": 1
+        }
+      }
+    ],
+    "seconds": 0.04394459701143205
+  },
+  {
+    "index": 1,
+    "source": {
+      "k": 3,
+      "types": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6
+      ],
+      "edges": [
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          5,
+          2
+        ],
+        [
+          0,
+          9,
+          4
+        ],
+        [
+          0,
+          10,
+          5
+        ],
+        [
+          0,
+          11,
+          7
+        ],
+        [
+          0,
+          15,
+          6
+        ],
+        [
+          0,
+          16,
+          8
+        ],
+        [
+          0,
+          17,
+          3
+        ],
+        [
+          1,
+          3,
+          19
+        ],
+        [
+          1,
+          4,
+          18
+        ],
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          1,
+          9,
+          7
+        ],
+        [
+          1,
+          10,
+          6
+        ],
+        [
+          1,
+          11,
+          10
+        ],
+        [
+          1,
+          15,
+          20
+        ],
+        [
+          1,
+          16,
+          9
+        ],
+        [
+          1,
+          17,
+          11
+        ],
+        [
+          2,
+          0,
+          14
+        ],
+        [
+          2,
+          1,
+          12
+        ],
+        [
+          2,
+          2,
+          13
+        ],
+        [
+          2,
+          9,
+          20
+        ],
+        [
+          2,
+          10,
+          19
+        ],
+        [
+          2,
+          11,
+          4
+        ],
+        [
+          2,
+          12,
+          5
+        ],
+        [
+          2,
+          13,
+          3
+        ],
+        [
+          2,
+          14,
+          18
+        ],
+        [
+          6,
+          0,
+          16
+        ],
+        [
+          6,
+          1,
+          15
+        ],
+        [
+          6,
+          2,
+          8
+        ],
+        [
+          6,
+          15,
+          13
+        ],
+        [
+          6,
+          16,
+          14
+        ],
+        [
+          6,
+          17,
+          12
+        ],
+        [
+          6,
+          18,
+          6
+        ],
+        [
+          6,
+          19,
+          7
+        ],
+        [
+          6,
+          20,
+          17
+        ]
+      ]
+    },
+    "triage": {
+      "schema": "portsearch-triage-v1",
+      "source_sha256": "f4321c733e8e2ea467dd05569897a08848edb58435d55304d49d643948900a8a",
+      "images": [],
+      "free": null,
+      "torsion": null,
+      "budget": {
+        "max_images": 256
+      }
+    },
+    "audit": {
+      "source_sha256": "f4321c733e8e2ea467dd05569897a08848edb58435d55304d49d643948900a8a",
+      "D_status": "UNKNOWN",
+      "group_status": "UNKNOWN",
+      "free_presentation": null,
+      "checked_images": 0,
+      "transport": "fixed_source_presentation_only",
+      "complete_odd_B_source": true
+    },
+    "learned_rules": [
+      {
+        "schema": "portsearch-rule-v2",
+        "context": "odd-B/F2/phase41-v1",
+        "premises": [
+          [
+            0,
+            0,
+            2,
+            2,
+            3,
+            5,
+            3
+          ],
+          [
+            0,
+            1,
+            6,
+            4,
+            3
+          ],
+          [
+            0,
+            2,
+            2,
+            0,
+            6,
+            0,
+            3
+          ],
+          [
+            0,
+            2,
+            2,
+            3,
+            0,
+            6,
+            6,
+            2
+          ],
+          [
+            0,
+            2,
+            2,
+            6,
+            4,
+            6,
+            2
+          ],
+          [
+            0,
+            5,
+            7,
+            1,
+            6
+          ],
+          [
+            0,
+            6,
+            0,
+            7,
+            2,
+            2
+          ],
+          [
+            2,
+            7,
+            7
+          ]
+        ],
+        "derivation": [
+          {
+            "op": "premise",
+            "index": 0
+          },
+          {
+            "op": "premise",
+            "index": 1
+          },
+          {
+            "op": "premise",
+            "index": 2
+          },
+          {
+            "op": "premise",
+            "index": 3
+          },
+          {
+            "op": "premise",
+            "index": 4
+          },
+          {
+            "op": "premise",
+            "index": 5
+          },
+          {
+            "op": "premise",
+            "index": 6
+          },
+          {
+            "op": "premise",
+            "index": 7
+          },
+          {
+            "op": "eliminate",
+            "relation": 7,
+            "target": 0,
+            "letter": 2
+          },
+          {
+            "op": "eliminate",
+            "relation": 7,
+            "target": 2,
+            "letter": 2
+          },
+          {
+            "op": "conjugate",
+            "source": 9,
+            "by": [
+              0,
+              6,
+              6,
+              6,
+              6,
+              0,
+              6
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 7,
+            "target": 3,
+            "letter": 2
+          },
+          {
+            "op": "conjugate",
+            "source": 11,
+            "by": [
+              0,
+              6,
+              6,
+              6,
+              6,
+              3
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 7,
+            "target": 4,
+            "letter": 2
+          },
+          {
+            "op": "eliminate",
+            "relation": 7,
+            "target": 5,
+            "letter": 2
+          },
+          {
+            "op": "eliminate",
+            "relation": 7,
+            "target": 6,
+            "letter": 2
+          },
+          {
+            "op": "eliminate",
+            "relation": 1,
+            "target": 8,
+            "letter": 6
+          },
+          {
+            "op": "conjugate",
+            "source": 16,
+            "by": [
+              0,
+              0,
+              3,
+              4,
+              1,
+              0,
+              3,
+              4,
+              1,
+              0,
+              3,
+              4,
+              1,
+              0,
+              3,
+              4,
+              1,
+              0,
+              3,
+              4,
+              3,
+              0,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 1,
+            "target": 10,
+            "letter": 6
+          },
+          {
+            "op": "conjugate",
+            "source": 18,
+            "by": [
+              0,
+              3,
+              0,
+              3,
+              4,
+              1,
+              0,
+              3,
+              4,
+              1,
+              0,
+              3,
+              4,
+              1,
+              0,
+              3,
+              4,
+              1,
+              0,
+              0,
+              3,
+              4,
+              1
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 1,
+            "target": 15,
+            "letter": 6
+          },
+          {
+            "op": "conjugate",
+            "source": 20,
+            "by": [
+              0,
+              3,
+              4,
+              1,
+              0,
+              0,
+              3,
+              4,
+              1,
+              0,
+              3,
+              4,
+              1,
+              0,
+              3,
+              4,
+              1
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 1,
+            "target": 12,
+            "letter": 6
+          },
+          {
+            "op": "conjugate",
+            "source": 22,
+            "by": [
+              0,
+              3,
+              4,
+              1,
+              0,
+              3,
+              4,
+              1,
+              0,
+              3,
+              4,
+              1,
+              0,
+              3,
+              4,
+              1
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 1,
+            "target": 13,
+            "letter": 6
+          },
+          {
+            "op": "inverse",
+            "source": 24
+          },
+          {
+            "op": "conjugate",
+            "source": 25,
+            "by": [
+              4,
+              3,
+              0,
+              1,
+              4,
+              3,
+              0,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 1,
+            "target": 14,
+            "letter": 6
+          },
+          {
+            "op": "conjugate",
+            "source": 27,
+            "by": [
+              3,
+              0,
+              1,
+              4,
+              3,
+              0,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 1,
+            "target": 7,
+            "letter": 6
+          },
+          {
+            "op": "conjugate",
+            "source": 29,
+            "by": [
+              2,
+              4,
+              3,
+              0,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "op": "inverse",
+            "source": 26
+          },
+          {
+            "op": "overlap",
+            "left": 31,
+            "right": 23,
+            "left_rotation": 0,
+            "right_rotation": 26,
+            "length": 28
+          },
+          {
+            "op": "conjugate",
+            "source": 32,
+            "by": [
+              0
+            ]
+          },
+          {
+            "op": "overlap",
+            "left": 33,
+            "right": 17,
+            "left_rotation": 0,
+            "right_rotation": 1,
+            "length": 7
+          },
+          {
+            "op": "conjugate",
+            "source": 34,
+            "by": [
+              4,
+              1,
+              0,
+              3,
+              4,
+              1,
+              0
+            ]
+          },
+          {
+            "op": "inverse",
+            "source": 35
+          },
+          {
+            "op": "conjugate",
+            "source": 36,
+            "by": [
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "op": "inverse",
+            "source": 21
+          },
+          {
+            "op": "overlap",
+            "left": 38,
+            "right": 26,
+            "left_rotation": 0,
+            "right_rotation": 8,
+            "length": 17
+          },
+          {
+            "op": "conjugate",
+            "source": 39,
+            "by": [
+              0,
+              3
+            ]
+          },
+          {
+            "op": "conjugate",
+            "source": 40,
+            "by": [
+              0,
+              1,
+              4,
+              3
+            ]
+          },
+          {
+            "op": "tf_root",
+            "source": 41,
+            "root": [
+              0,
+              0,
+              1,
+              4,
+              3
+            ],
+            "exponent": 2
+          },
+          {
+            "op": "overlap",
+            "left": 21,
+            "right": 19,
+            "left_rotation": 6,
+            "right_rotation": 7,
+            "length": 18
+          },
+          {
+            "op": "inverse",
+            "source": 43
+          },
+          {
+            "op": "conjugate",
+            "source": 44,
+            "by": [
+              3
+            ]
+          },
+          {
+            "op": "overlap",
+            "left": 37,
+            "right": 28,
+            "left_rotation": 2,
+            "right_rotation": 11,
+            "length": 5
+          },
+          {
+            "op": "conjugate",
+            "source": 46,
+            "by": [
+              4,
+              1,
+              0,
+              3
+            ]
+          }
+        ],
+        "conclusion": {
+          "kind": "d_support",
+          "reductions": [
+            {
+              "source": 30,
+              "letter": 2
+            },
+            {
+              "source": 1,
+              "letter": 6
+            }
+          ],
+          "equalities": [
+            {
+              "first": 1,
+              "second": 3,
+              "source": 37
+            },
+            {
+              "first": 1,
+              "second": 4,
+              "source": 45
+            },
+            {
+              "first": 2,
+              "second": 4,
+              "source": 47
+            },
+            {
+              "first": 2,
+              "second": 5,
+              "source": 37
+            },
+            {
+              "first": 2,
+              "second": 6,
+              "source": 47
+            },
+            {
+              "first": 4,
+              "second": 7,
+              "source": 42
+            },
+            {
+              "first": 7,
+              "second": 8,
+              "source": 47
+            }
+          ],
+          "bound": 2
+        }
+      }
+    ],
+    "seconds": 0.0765160410082899
+  },
+  {
+    "index": 2,
+    "source": {
+      "k": 3,
+      "types": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6
+      ],
+      "edges": [
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          5,
+          4
+        ],
+        [
+          0,
+          9,
+          3
+        ],
+        [
+          0,
+          10,
+          5
+        ],
+        [
+          0,
+          11,
+          6
+        ],
+        [
+          0,
+          15,
+          7
+        ],
+        [
+          0,
+          16,
+          8
+        ],
+        [
+          0,
+          17,
+          2
+        ],
+        [
+          1,
+          3,
+          19
+        ],
+        [
+          1,
+          4,
+          18
+        ],
+        [
+          1,
+          5,
+          8
+        ],
+        [
+          1,
+          9,
+          7
+        ],
+        [
+          1,
+          10,
+          6
+        ],
+        [
+          1,
+          11,
+          9
+        ],
+        [
+          1,
+          15,
+          20
+        ],
+        [
+          1,
+          16,
+          11
+        ],
+        [
+          1,
+          17,
+          10
+        ],
+        [
+          2,
+          0,
+          13
+        ],
+        [
+          2,
+          1,
+          14
+        ],
+        [
+          2,
+          2,
+          12
+        ],
+        [
+          2,
+          9,
+          4
+        ],
+        [
+          2,
+          10,
+          20
+        ],
+        [
+          2,
+          11,
+          19
+        ],
+        [
+          2,
+          12,
+          5
+        ],
+        [
+          2,
+          13,
+          18
+        ],
+        [
+          2,
+          14,
+          3
+        ],
+        [
+          6,
+          0,
+          17
+        ],
+        [
+          6,
+          1,
+          16
+        ],
+        [
+          6,
+          2,
+          14
+        ],
+        [
+          6,
+          15,
+          7
+        ],
+        [
+          6,
+          16,
+          8
+        ],
+        [
+          6,
+          17,
+          15
+        ],
+        [
+          6,
+          18,
+          6
+        ],
+        [
+          6,
+          19,
+          12
+        ],
+        [
+          6,
+          20,
+          13
+        ]
+      ]
+    },
+    "triage": {
+      "schema": "portsearch-triage-v1",
+      "source_sha256": "4d037e9070c01b39e90311564d17484aec4edc84b5ba46e2c28d557b42692ae6",
+      "images": [],
+      "free": null,
+      "torsion": null,
+      "budget": {
+        "max_images": 256
+      }
+    },
+    "audit": {
+      "source_sha256": "4d037e9070c01b39e90311564d17484aec4edc84b5ba46e2c28d557b42692ae6",
+      "D_status": "UNKNOWN",
+      "group_status": "UNKNOWN",
+      "free_presentation": null,
+      "checked_images": 0,
+      "transport": "fixed_source_presentation_only",
+      "complete_odd_B_source": true
+    },
+    "learned_rules": [
+      {
+        "schema": "portsearch-rule-v2",
+        "context": "odd-B/F2/phase41-v1",
+        "premises": [
+          [
+            0,
+            0,
+            1,
+            5,
+            5,
+            6,
+            1
+          ],
+          [
+            0,
+            0,
+            2,
+            2,
+            3,
+            5
+          ],
+          [
+            0,
+            0,
+            6,
+            6,
+            6,
+            3
+          ],
+          [
+            0,
+            1,
+            5,
+            1
+          ],
+          [
+            0,
+            6,
+            0,
+            6,
+            2
+          ],
+          [
+            1,
+            1,
+            7,
+            5,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            6,
+            5,
+            6
+          ]
+        ],
+        "derivation": [
+          {
+            "op": "premise",
+            "index": 0
+          },
+          {
+            "op": "premise",
+            "index": 1
+          },
+          {
+            "op": "premise",
+            "index": 2
+          },
+          {
+            "op": "premise",
+            "index": 3
+          },
+          {
+            "op": "premise",
+            "index": 4
+          },
+          {
+            "op": "premise",
+            "index": 5
+          },
+          {
+            "op": "premise",
+            "index": 6
+          },
+          {
+            "op": "eliminate",
+            "relation": 3,
+            "target": 0,
+            "letter": 0
+          },
+          {
+            "op": "conjugate",
+            "source": 7,
+            "by": [
+              3
+            ]
+          },
+          {
+            "op": "inverse",
+            "source": 8
+          },
+          {
+            "op": "conjugate",
+            "source": 9,
+            "by": [
+              7,
+              2
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 3,
+            "target": 1,
+            "letter": 0
+          },
+          {
+            "op": "inverse",
+            "source": 11
+          },
+          {
+            "op": "conjugate",
+            "source": 12,
+            "by": [
+              2,
+              1,
+              5,
+              5,
+              1,
+              5
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 3,
+            "target": 2,
+            "letter": 0
+          },
+          {
+            "op": "inverse",
+            "source": 14
+          },
+          {
+            "op": "conjugate",
+            "source": 15,
+            "by": [
+              1,
+              7,
+              7,
+              7,
+              1,
+              5
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 3,
+            "target": 4,
+            "letter": 0
+          },
+          {
+            "op": "inverse",
+            "source": 17
+          },
+          {
+            "op": "conjugate",
+            "source": 18,
+            "by": [
+              5,
+              7,
+              1,
+              5,
+              1,
+              7
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 6,
+            "target": 16,
+            "letter": 1
+          },
+          {
+            "op": "inverse",
+            "source": 20
+          },
+          {
+            "op": "conjugate",
+            "source": 21,
+            "by": [
+              2,
+              2,
+              6,
+              5,
+              6,
+              6,
+              6,
+              6,
+              2,
+              6,
+              5,
+              6,
+              2,
+              6,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 6,
+            "target": 13,
+            "letter": 1
+          },
+          {
+            "op": "inverse",
+            "source": 23
+          },
+          {
+            "op": "conjugate",
+            "source": 24,
+            "by": [
+              2,
+              2,
+              6,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 6,
+            "target": 10,
+            "letter": 1
+          },
+          {
+            "op": "inverse",
+            "source": 26
+          },
+          {
+            "op": "conjugate",
+            "source": 27,
+            "by": [
+              5,
+              6
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 6,
+            "target": 5,
+            "letter": 1
+          },
+          {
+            "op": "conjugate",
+            "source": 29,
+            "by": [
+              7,
+              2
+            ]
+          },
+          {
+            "op": "inverse",
+            "source": 30
+          },
+          {
+            "op": "conjugate",
+            "source": 31,
+            "by": [
+              2,
+              6,
+              2,
+              6,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "eliminate",
+            "relation": 6,
+            "target": 19,
+            "letter": 1
+          },
+          {
+            "op": "inverse",
+            "source": 33
+          },
+          {
+            "op": "conjugate",
+            "source": 34,
+            "by": [
+              6,
+              2,
+              6,
+              5,
+              6,
+              2,
+              2,
+              6,
+              5,
+              6,
+              6
+            ]
+          },
+          {
+            "op": "overlap",
+            "left": 28,
+            "right": 25,
+            "left_rotation": 0,
+            "right_rotation": 9,
+            "length": 9
+          },
+          {
+            "op": "conjugate",
+            "source": 36,
+            "by": [
+              7,
+              2
+            ]
+          },
+          {
+            "op": "conjugate",
+            "source": 37,
+            "by": [
+              2,
+              2,
+              6,
+              5,
+              6
+            ]
+          },
+          {
+            "op": "overlap",
+            "left": 38,
+            "right": 35,
+            "left_rotation": 1,
+            "right_rotation": 15,
+            "length": 12
+          },
+          {
+            "op": "conjugate",
+            "source": 39,
+            "by": [
+              2,
+              6,
+              5,
+              6,
+              6
+            ]
+          },
+          {
+            "op": "overlap",
+            "left": 28,
+            "right": 22,
+            "left_rotation": 0,
+            "right_rotation": 0,
+            "length": 9
+          },
+          {
+            "op": "conjugate",
+            "source": 41,
+            "by": [
+              7,
+              2
+            ]
+          },
+          {
+            "op": "overlap",
+            "left": 32,
+            "right": 42,
+            "left_rotation": 3,
+            "right_rotation": 7,
+            "length": 8
+          },
+          {
+            "op": "overlap",
+            "left": 43,
+            "right": 40,
+            "left_rotation": 0,
+            "right_rotation": 0,
+            "length": 4
+          }
+        ],
+        "conclusion": {
+          "kind": "protected_power",
+          "source": 44,
+          "root": [
+            6
+          ],
+          "exponent": 1
+        }
+      }
+    ],
+    "seconds": 0.07291227299720049
+  }
+]

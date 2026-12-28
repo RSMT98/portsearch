@@ -1,0 +1,40 @@
+{
+  "asymptotic_only": true,
+  "cells": 90,
+  "connected_incidence": true,
+  "input_sha256": "bcca4060d0676eebac591058dc99bb5996513b66c8173cc43d7fd4658f68b9f4",
+  "largest_ratio": "2369042589642684720978402259952898211439/2369084153139943615062019370158126250700",
+  "limit_profile": [
+    82215000000000,
+    105922418796551,
+    111862581203449,
+    105922418796551,
+    52567418796551,
+    88155162406898,
+    82215000000000,
+    300000000000000
+  ],
+  "log_orbit_coefficient": "15481/10000",
+  "ordered_arcs": 715936,
+  "ordered_rows": 26030,
+  "pools": 691,
+  "prices": 13706,
+  "ratio": "10481/5000",
+  "same_edges_product_law": {
+    "certified_radius_lower_bound": "1115474964551195/1114386975627048",
+    "iterations": 9,
+    "rows": 1170
+  },
+  "schema": "e097-joint-check-v1",
+  "smallest_pool": 5489034,
+  "smallest_type": 82425,
+  "strict": true,
+  "tight_ordered_row": [
+    "C",
+    15,
+    79,
+    17,
+    70
+  ],
+  "vertex_types": 11826
+}

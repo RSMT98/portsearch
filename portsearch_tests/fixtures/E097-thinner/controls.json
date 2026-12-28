@@ -1,0 +1,148 @@
+{
+  "corruptions": {
+    "duplicate": "invalid or repeated type",
+    "unchanged_totals_wrong_pool": "unbalanced pool",
+    "wrong_price": "noncontracting row",
+    "wrong_profile": "wrong density",
+    "zero_mass": "positive integer required"
+  },
+  "exact_reverse_and_edge_words": [
+    "AbWAcB",
+    "BaZBcZ",
+    "BcBcZC",
+    "CbzWCb",
+    "WBcZCa",
+    "WzzWBc",
+    "ZwAcAc",
+    "bzWBcZ"
+  ],
+  "input_sha256": "bcca4060d0676eebac591058dc99bb5996513b66c8173cc43d7fd4658f68b9f4",
+  "layouts": [
+    {
+      "largest_rounding_error": "99999998491547/100000000000000",
+      "matching_status": "UNKNOWN",
+      "occupied_types": 10,
+      "points": 7,
+      "positive_pools": 15,
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "selected": 3,
+      "table_sha256": "f665fdcd725e1b736cf142c539004bfdcdc25416a830eaa49bb786bf08a9d706"
+    },
+    {
+      "largest_rounding_error": "199999927754501/100000000000000",
+      "matching_status": "UNKNOWN",
+      "occupied_types": 24,
+      "points": 17,
+      "positive_pools": 34,
+      "profile": [
+        2,
+        3,
+        4,
+        3,
+        0,
+        3,
+        2
+      ],
+      "selected": 9,
+      "table_sha256": "16a2ce2b6b8c1dfb9489de94f91af7dea5e00ae087455160f67f50539e915db3"
+    },
+    {
+      "largest_rounding_error": "19999998301963/10000000000000",
+      "matching_status": "UNKNOWN",
+      "occupied_types": 41,
+      "points": 31,
+      "positive_pools": 54,
+      "profile": [
+        4,
+        5,
+        6,
+        5,
+        2,
+        5,
+        4
+      ],
+      "selected": 15,
+      "table_sha256": "67c1ef3ff8ccb2024303469f28573c4fae459e3225ba64c97019be5bc4e1055e"
+    },
+    {
+      "largest_rounding_error": "15999975918167/4000000000000",
+      "matching_status": "UNKNOWN",
+      "occupied_types": 200,
+      "points": 159,
+      "positive_pools": 210,
+      "profile": [
+        21,
+        26,
+        28,
+        26,
+        14,
+        23,
+        21
+      ],
+      "selected": 75,
+      "table_sha256": "804b663d4486a2c9ef764778f817ca7478294518be979b7e3ac4499edadcf8a8"
+    },
+    {
+      "largest_rounding_error": "110710196507523/12500000000000",
+      "matching_status": "UNKNOWN",
+      "occupied_types": 2520,
+      "points": 6295,
+      "positive_pools": 598,
+      "profile": [
+        823,
+        1060,
+        1120,
+        1060,
+        526,
+        883,
+        823
+      ],
+      "selected": 3003,
+      "table_sha256": "d0008ba01a53a7d5529d358d5ba4b559e31c4ff478ed2efcdb4c3496e41c7e2e"
+    },
+    {
+      "largest_rounding_error": "798228335228337/50000000000000",
+      "matching_status": "UNKNOWN",
+      "occupied_types": 4170,
+      "points": 6288607,
+      "positive_pools": 650,
+      "profile": [
+        822151,
+        1059225,
+        1118627,
+        1059225,
+        525675,
+        881553,
+        822151
+      ],
+      "selected": 3000003,
+      "table_sha256": "7a7fe7e76d87c91689d2cdeec39af522b96756d537936e7dbebc31140da2a244"
+    },
+    {
+      "largest_rounding_error": "99999998491547/100000000000000",
+      "matching_status": "UNKNOWN",
+      "occupied_types": 11826,
+      "points": 628860000000007,
+      "positive_pools": 691,
+      "profile": [
+        82215000000001,
+        105922418796552,
+        111862581203450,
+        105922418796552,
+        52567418796552,
+        88155162406899,
+        82215000000001
+      ],
+      "selected": 300000000000003,
+      "table_sha256": "b008090f3a9770d4fb3c7e8a61c5bf103ee57512b72599c4331146a6a8e1a78a"
+    }
+  ]
+}

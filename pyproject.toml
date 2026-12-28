@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portsearch"
+version = "0.1.0"
+description = "Proof-carrying, resumable search for seven-type port graphs"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+portsearch = "portsearch.cli:main"
+
+[tool.setuptools]
+packages = ["portsearch"]
+
+[project.optional-dependencies]
+sat = ["python-sat==1.9.dev27"]
+
+[tool.setuptools.package-data]
+portsearch = ["native/*.cpp", "native/*.hpp"]
