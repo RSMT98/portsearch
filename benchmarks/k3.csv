@@ -1,0 +1,13 @@
+id,method,workers,complete,models,guards,retained,wall,user,system,rss_kib
+auto,Portsearch,8,True,,,,186.14,1276.37,28.53,191788
+single,Portsearch,1,True,,,,1369.77,1310.91,25.45,57468
+support,CaDiCaL 3.0 with support bounds,1,False,11191,10608,360,1802.73,1785.24,0.52,145976
+glucose42,Glucose 4.2,1,False,22424,22419,0,1803.45,1772.91,9.43,167952
+maplesat,MapleSAT,1,False,21133,21133,0,1802.95,1789.72,0.72,157144
+maplechrono,MapleChrono,1,False,11708,9820,1265,1803.62,1787.61,0.52,144108
+cadical195,CaDiCaL 1.9.5,1,False,16307,13538,1300,1803.87,1790.5,0.76,170612
+minisat22,MiniSat 2.2,1,False,19870,18694,517,1803.63,1787.0,0.63,179932
+cadical300,CaDiCaL 3.0,1,False,18589,18554,16,1803.23,1752.03,30.7,154156
+z3,Z3,1,False,11196,10446,435,1802.93,1791.69,0.56,185768
+cpsat,OR-Tools CP-SAT,1,False,6550,6547,3,1801.4,1793.79,0.79,180800
+highs,HiGHS,1,False,5577,5252,243,1801.82,1789.79,3.4,120248
